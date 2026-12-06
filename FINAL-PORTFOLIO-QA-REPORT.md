@@ -17,7 +17,7 @@
 | Project links and records | **Passed with one removed broken link** | All 12 detail pages load; ZAZU website and listed store/profile destinations were checked. The broken MySOS Play URL was removed. |
 | SEO/production host | **Passed** | Live canonical and Open Graph URLs, sitemap and robots reference the verified Vercel origin. The deployment environment setting itself was not inspected. |
 | TypeScript / ESLint / build | **Passed** | Commands completed successfully; the build has one pre-existing non-fatal Next.js warning described below. |
-| Production redeployment of latest contrast fix | **Pending final live confirmation** | The submitted CSS fix must deploy before its rendered contrast can be remeasured on the live site. |
+| Production redeployment of latest contrast fix | **Passed** | Latest deployment served the corrected light-theme button and home CTA colors; contact submit text measured 5.30:1 against its background. |
 
 ## Enhancements and corrections
 
@@ -25,7 +25,7 @@
 - ZAZU’s case study describes the supplied Flutter contribution and separates it from backend-team ownership. Fantasy identifies Jayesh’s role as Flutter Developer and labels the project **MVP**; undocumented backend ownership and state-management details are not attributed.
 - MySOS’s Google Play URL returned a 404 in browser verification, so that outbound link was removed rather than replaced with a guessed URL.
 - Project artwork remains marked as concept artwork. Existing project image loading uses `next/image`; screenshot presentation uses contain sizing. `public/images/projects/README.md` documents how to add owner-approved authentic captures and accurate alt text.
-- Light-theme blue was adjusted to `#0068d7`, with white text on primary buttons and an explicit home-button gradient. This addresses the measured 4.10:1 light-theme contact-button contrast from the deployed version before this last CSS change. Targeted color math for the new colors gives 4.95:1 for blue against the light page background, 5.30:1 for white on the blue button, 7.22:1 for white on the purple gradient endpoint and 5.91:1 for secondary body text against the light page background. The deployed rendering must be rechecked after publication.
+- Light-theme blue was adjusted to `#0068d7`, with white text on primary buttons and an explicit home-button gradient. This addresses the measured 4.10:1 light-theme contact-button contrast from the prior deployment. The live deployment served the new contact button colors, measured at 5.30:1. The new palette also measures 4.95:1 for blue against the light page background, 7.22:1 for white on the purple gradient endpoint and 5.91:1 for secondary body text against the light page background. The home CTA gradient and white label were confirmed in the deployed CSS.
 - No dependency was upgraded and no unrelated feature was changed.
 
 ## Responsive browser QA
@@ -108,7 +108,6 @@ An initial parallel run raced with `.next` generation and hit a sandbox write de
 
 ### Not tested / follow-up
 
-- Recheck live contrast after the latest light-theme CSS change has deployed.
 - Screen-reader behavior, reduced-motion OS emulation, third-party Open Graph preview rendering and cross-browser/device testing remain untested.
 - The pre-existing non-fatal `z-index` Next.js build warning remains.
 
