@@ -17,7 +17,7 @@ New `/skills` and `/case-studies` pages make those sections directly accessible.
 - Updated title, Ahmedabad location, phone, email, LinkedIn and GitHub in centralized `src/data/profile.ts`.
 - Added the supplied employment history inside About under “Professional Background”; no standalone Experience page or nav item was added.
 - Set the experience label to 3+ years, following the continuous dates supplied in the implementation brief.
-- Kept the BCA visible and left the MSc suppressed until current enrollment is confirmed.
+- Added the confirmed M.Sc. IT (2024–Present, Currently Pursuing) and retained the BCA (2021–2024).
 - Added the supplied AI-assisted tools (OpenAI Codex, Cursor, Claude Code and Trae). Qoder/Queue was omitted because the brief said to verify the intended product name first.
 
 ### Sections and navigation
@@ -31,10 +31,11 @@ New `/skills` and `/case-studies` pages make those sections directly accessible.
 
 ### Project inventory and data
 
-- Added ZAZU (solo role, website link, supplied scope/features/stack) and Fantasy (solo MVP, iOS build uploaded but not public, supplied features/stack).
+- Added ZAZU (solo Flutter role, backend team boundary, website link, supplied scope/features/stack) and Fantasy (Flutter Developer, MVP, iOS build uploaded but not public, supplied features/stack).
 - Set the featured order: ZAZU, Fantasy, CyberArk Plugin, Ziksu, DC Parking.
 - Removed ABC UPI from `src/data/projects.ts`; archive, search, generated sitemap and static params derive from that catalog. `/work/abc-upi` now returns 404.
-- Retained the other seven archive projects. Teacher App and My School App are grouped visually while preserving their separate identities, feature lists, project pages and store URLs.
+- Retained the other seven archive projects. Teacher App and My School App are grouped visually while preserving their separate identities, feature lists and project pages.
+- Removed the MySOS Google Play link after production browser verification returned a 404.
 - Added optional project status, full description, image/gallery, website/GitHub URL, collection and display-order fields. Status is shown only when supplied; Fantasy is labeled MVP. No other project is called production/public without evidence.
 - Moved existing concept image paths for projects into the centralized project records. Concept labels remain visible. Existing disputed JustIDT/Soliket links and the unverified MySOS Apple link are omitted; no project GitHub URL or store link was invented.
 
@@ -50,7 +51,7 @@ New `/skills` and `/case-studies` pages make those sections directly accessible.
 - Updated root title/description, Open Graph and Twitter identity, Person JSON-LD address and `sameAs` links to use Ahmedabad and the supplied GitHub profile.
 - Updated About, Work and Contact metadata, added metadata for Skills and Case Studies, and refreshed the generated Open Graph card copy.
 - Added `/skills` and `/case-studies` to the generated sitemap. Robots still references the generated sitemap.
-- Kept the safe `http://localhost:3000` fallback in `src/lib/site.ts`; no production domain was supplied. Set `NEXT_PUBLIC_SITE_URL` in deployment before launch.
+- Set the production origin `https://jayesh-portfolio-pi.vercel.app` as the `src/lib/site.ts` fallback and in `.env.example`. Deployment-level `NEXT_PUBLIC_SITE_URL` should use the same origin if explicitly configured.
 
 ## Files modified
 
@@ -91,10 +92,9 @@ No dependencies, source assets, favicon or existing audit documents were changed
 
 ## Assets and content still needed
 
-- No authentic app screenshots were supplied. Existing project artwork remains labeled as conceptual; approved screenshots/gallery assets can be added later.
-- MSc IT status needs confirmation and remains unpublished.
+- No authentic app screenshots were present in the supplied assets. All existing project visuals remain labeled as concept artwork. `public/images/projects/README.md` documents how to add approved screenshots later.
 - No testimonials, awards, certificates, outcome metrics, résumé, project-specific GitHub/demo links or new client logos were supplied; none were invented.
-- Confirm attribution/ownership and current destination for the retained store listings before public release. The JustIDT/J the App and Soliket records previously showed listing/name inconsistencies; their external links are omitted pending confirmation. The MySOS Apple link also remains omitted.
+- Confirm attribution/ownership for project records and retained store listings before public release. The JustIDT/J the App and Soliket external links remain omitted pending verification. MySOS has no external store link after its Play URL returned 404; no replacement was guessed.
 - ZAZU website `https://doyouzazu.com/` and the supplied GitHub profile are included from the user-provided source of truth; confirm public presentation permissions where applicable.
 
 ## Verification results

@@ -209,3 +209,22 @@ html[data-theme="light"] .skills-page-groups .skill-chip{background:#fff;color:#
   .contact-social-links{flex-wrap:wrap}
   .home-project-copy{padding:8px 4px 12px}
 }
+/* Project visuals stay explicitly labeled and use Next's optimized image pipeline. */
+.project-art.has-project-image{background-image:none}
+.project-art-image{z-index:0;object-fit:cover}
+.project-art-image.is-product-screenshot{object-fit:contain;padding:16px}
+.project-art.has-project-image:before{z-index:1}
+.project-art.has-project-image .art-caption,.project-art.has-project-image .art-coordinate{z-index:2}
+.about-education{padding:34px 0 78px;border-top:1px solid var(--line)}
+.about-education>h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.05em;font-weight:500;margin:12px 0 24px}
+.about-education .education-card{min-height:88px;align-items:flex-start}
+.about-education .education-card h3{font-size:14px}
+.about-education .education-card p{font-size:12px}
+.about-education .education-card small{font-size:11px}
+.case-study-implementation{display:grid;grid-template-columns:.75fr 1.25fr;gap:34px;padding:35px 7% 70px;border-top:1px solid var(--line)}
+.case-study-implementation h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.05em;font-weight:500;margin:14px 0}
+.case-study-implementation h2 em{font-style:normal;color:var(--muted)}
+.case-study-implementation .case-list{margin-top:0}
+.case-scope{padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--secondary);font-size:13px;line-height:1.7}
+.case-scope strong{color:var(--text)}
+@media(max-width:760px){.case-study-implementation{grid-template-columns:1fr;gap:8px;padding-inline:0}.about-education{padding-bottom:48px}.about-education .education-cards{grid-template-columns:1fr}}

@@ -23,25 +23,32 @@ export type Project = {
   featured: boolean;
   displayOrder: number;
   collection?: string;
-  imageType: "concept";
+  imageType: "concept" | "screenshot";
   imageLabel: string;
+  caseStudy?: {
+    overview: string;
+    technicalApproach: string[];
+    scopeBoundary: string;
+  };
 };
 
 export const projects: Project[] = [
   {
     id: "01", slug: "zazu", title: "ZAZU", category: "Social / Rewards",
-    role: "Solo Flutter Developer", description: "A US-based social and business discovery platform where businesses list their services, create rewards, engage customers and promote events through a subscription model.",
-    fullDescription: "ZAZU combines social discovery with business listings and rewards. My work covered improvements to existing application flows, business features, rewards, challenges, events, social feeds and engagement features.",
-    features: ["Business listings and business features", "Custom reward coupons and point-based rewards", "Social feed loading improvements", "Challenges and multi-challenge Blitz", "Event claiming and sponsored events", "Notification redirection", "Points leaderboard"],
-    technologies: ["Flutter", "Dart", "Riverpod", "REST APIs", "Firebase Cloud Messaging"], contributions: ["Improved existing application behavior and resolved bugs", "Implemented notification redirection and reward coupon functionality", "Worked on business features, social feed loading, challenges, events, Blitz, points and leaderboards"],
+    role: "Solo Flutter Developer", description: "A US-based social and business discovery platform where businesses promote services, create rewards, engage customers through posts and sponsor events.",
+    fullDescription: "ZAZU helps people discover local businesses, challenges, rewards and events. Businesses can promote their services, publish posts, create reward programs and sponsor events. Jayesh independently handled Flutter application development; backend development was handled separately by the backend team.",
+    features: ["Challenges where users participate and earn points", "Business event claiming and sponsored events", "Blitz, which groups challenges and brings together points and leaderboards", "Business services, reward coupons and customer engagement through posts"],
+    technologies: ["Flutter", "Dart", "Riverpod", "REST APIs", "Firebase Cloud Messaging"], contributions: ["Independently handled Flutter application development and improved existing app functionality", "Fixed production issues and optimized application performance", "Integrated REST APIs and Firebase Cloud Messaging, including notification redirection", "Improved reward coupon and business functionality", "Optimized feed loading"],
+    caseStudy: { overview: "ZAZU is a US-based social and business discovery platform. Businesses promote their services, run rewards, engage customers through posts and sponsor local events.", technicalApproach: ["Built and maintained the Flutter application using Dart and Riverpod.", "Integrated the client with REST APIs developed by a separate backend team.", "Integrated Firebase Cloud Messaging and implemented notification redirection into the relevant app flows.", "Improved feed loading and existing business, reward coupon, challenge, event and Blitz functionality.", "Blitz groups multiple challenges together and presents points and leaderboards."], scopeBoundary: "Jayesh owned Flutter application development. Backend development was handled separately by the backend team." },
     platforms: ["Android", "iOS"], websiteUrl: "https://doyouzazu.com/", accentColor: "#51c7a6", featured: true, displayOrder: 1, imageType: "concept", imageLabel: "Concept artwork for the ZAZU social and rewards platform"
   },
   {
     id: "02", slug: "fantasy", title: "Fantasy", category: "Fantasy Sports / Creator Leagues",
-    role: "Solo Flutter Developer", status: "MVP", description: "An influencer-based fantasy league MVP where users join leagues, draft creators and compete based on influencer YouTube reach.",
-    fullDescription: "The MVP supports influencer discovery, configurable leagues and real-time drafting. An iOS build has been uploaded but is not publicly available to general users.",
-    features: ["Influencer discovery and categorization by niche and reach", "Configurable league formats and scheduling", "Real-time socket-based influencer drafting", "Swipe selection and influencer drop flows", "Public and private league creation and joining", "Leaderboards based on reach and league performance", "Firebase integration and Branch deep links"],
-    technologies: ["Flutter", "Dart", "Firebase", "Socket-based communication", "Branch SDK"], contributions: ["Solo Flutter development of the MVP", "Implemented league, influencer discovery and drafting experiences as described in the supplied project brief"],
+    role: "Flutter Developer", status: "MVP", description: "An influencer-based fantasy league MVP where users join leagues, draft creators and compete based on influencers’ niche and audience reach.",
+    fullDescription: "Fantasy is an influencer-based fantasy league MVP. Users can create or join public and private leagues, discover influencers by niche and audience reach, and take part in scheduled drafts. An iOS build has been uploaded but is not publicly available to general users.",
+    features: ["Influencer-based league creation", "Public and private leagues", "Real-time influencer drafting over socket-based communication", "Swipe-based influencer selection", "League start and end time configuration", "Points-based leaderboards", "Firebase and Branch SDK integrations"],
+    technologies: ["Flutter", "Dart", "Firebase", "Socket-based communication", "Branch SDK"], contributions: ["Developed the Flutter application MVP and its league, influencer discovery and drafting experiences", "Implemented swipe-based selection and user-facing league workflows", "Worked with the documented Firebase, socket-based communication and Branch SDK integrations"],
+    caseStudy: { overview: "Fantasy is an influencer-based fantasy league MVP. Users participate in leagues built around influencers, their niche and audience reach.", technicalApproach: ["Implemented the Flutter application flows for league creation, public and private league participation, influencer discovery and drafting.", "The real-time draft experience uses socket-based communication. Server ownership and protocol details are not specified in the project record.", "Swipe-based influencer selection is part of the documented user interaction.", "Firebase and Branch SDK are listed in the project stack; detailed configuration and deep-link routing rules are not documented.", "The project record does not identify an application state-management package or pattern, so none is attributed.", "League start and end times can be configured, with a points-based leaderboard experience."], scopeBoundary: "This record describes Flutter application implementation. Backend development and ownership are not attributed to Jayesh." },
     platforms: ["iOS build uploaded; not publicly available"], accentColor: "#8b79e8", featured: true, displayOrder: 2, imageType: "concept", imageLabel: "Concept illustration for an influencer fantasy league; not a product screenshot"
   },
   {
@@ -93,7 +100,7 @@ export const projects: Project[] = [
     id: "10", slug: "mysos", title: "MySOS", category: "Healthcare",
     role: "Team Developer", description: "A mobile application that helps users discover nearby blood donors and register as donors, using location functionality and push notifications.",
     features: ["Nearby donor discovery", "Donor registration", "Location functionality", "Push notifications"], technologies: ["Flutter", "Firebase"],
-    contributions: ["Contributed to a healthcare and social impact mobile application; specific feature ownership is not specified"], platforms: ["Android", "iOS"], image: "/portfolio/thumb-mysos.png", playStoreUrl: "https://play.google.com/store/apps/details?id=in.mysos.app", accentColor: "#ff7c7c", featured: false, displayOrder: 10, imageType: "concept", imageLabel: "Conceptual donor discovery map"
+    contributions: ["Contributed to a healthcare and social impact mobile application; specific feature ownership is not specified"], platforms: ["Android", "iOS"], image: "/portfolio/thumb-mysos.png", accentColor: "#ff7c7c", featured: false, displayOrder: 10, imageType: "concept", imageLabel: "Conceptual donor discovery map"
   },
   {
     id: "11", slug: "tinker-village-teacher", title: "Tinker Village: Teacher App", category: "Education",
