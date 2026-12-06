@@ -4,6 +4,8 @@
 **Scope:** Existing portfolio redesign, content restructuring, route and SEO updates, accessibility/responsive refinements, and verification.  
 **Architecture:** Existing Next.js App Router, React, TypeScript, Tailwind/custom CSS and reusable components retained. No dependencies were added or updated.
 
+> **Current QA:** See [FINAL-PORTFOLIO-QA-REPORT.md](FINAL-PORTFOLIO-QA-REPORT.md) for final enhancement and production verification. Sections below marked historical describe earlier checkpoints and are superseded by that report.
+
 ## Summary
 
 The portfolio now presents Jayesh Kubavat as a Flutter Mobile App Developer in Ahmedabad. The project catalog remains the single source of truth and now leads with ZAZU, Fantasy, CyberArk Plugin, Ziksu and DC Parking. ABC UPI is removed from the app catalog and generated routes. Teacher App and My School App remain distinct records and detail pages, and the archive presents them together under “Teacher App / My School App – Education Applications.”
@@ -97,7 +99,7 @@ No dependencies, source assets, favicon or existing audit documents were changed
 - Confirm attribution/ownership for project records and retained store listings before public release. The JustIDT/J the App and Soliket external links remain omitted pending verification. MySOS has no external store link after its Play URL returned 404; no replacement was guessed.
 - ZAZU website `https://doyouzazu.com/` and the supplied GitHub profile are included from the user-provided source of truth; confirm public presentation permissions where applicable.
 
-## Verification results
+## Initial redesign verification (historical; superseded)
 
 ### TypeScript
 
@@ -122,14 +124,14 @@ No dependencies, source assets, favicon or existing audit documents were changed
 - I started the production server and attempted browser inspection. The Windows browser reported incoming user input during navigation, so I stopped controlling that browser window. The local browser connection was also isolated from the sandbox; a local HTTP check was then permitted and completed successfully.
 - **Visual browser verification was not completed.** No viewport screenshots or rendered measurements are claimed for 1440, 1280, 1024, 768, 390 or 360px. Dark/light rendering, keyboard flow, screen-reader behavior, reduced motion, color contrast and overflow therefore remain unverified in a real browser.
 
-## Outstanding tasks
+## Outstanding tasks at initial checkpoint (historical; superseded)
 
 1. Resolve the ESLint config failure so source lint can run.
 2. Complete visual browser QA at the requested widths and in both themes, including keyboard/focus/reduced-motion/accessibility checks.
 3. Verify production external listing ownership and destinations, confirm project permissions, and supply authentic screenshots if available.
 4. Confirm the MSc status and set `NEXT_PUBLIC_SITE_URL` to the real production origin before deployment.
 
-## Items requiring Jayesh’s confirmation
+## Items requiring Jayesh’s confirmation at initial checkpoint (historical; superseded)
 
 - Current MSc IT enrollment/completion status.
 - Permission to publish ZAZU/Fantasy and CyberArk project details and any approved application images.
@@ -139,7 +141,7 @@ No dependencies, source assets, favicon or existing audit documents were changed
 
 No separate Experience section was added. Salary, CTC and notice period are not exposed. No fake screenshots, testimonials, awards, certifications or metrics were created.
 
-## Final QA — 6 December 2026
+## Intermediate QA snapshot — 6 December 2026 (historical; superseded)
 
 ### Passed
 

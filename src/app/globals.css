@@ -38,10 +38,12 @@ html[data-theme="light"] .tech-logo-row span{background:#fff;color:#3e4a5a;box-s
 
 /* Portfolio home redesign */
 :root{--bg:#070b11;--bg2:#0b111a;--surface:#101720;--text:#f4f7fb;--secondary:#aeb8c6;--muted:#748196;--line:rgba(171,194,220,.16);--blue:#32d8f0;--violet:#9a55ff;--green:#17d98a;color-scheme:dark}
-html[data-theme="light"]{--bg:#f5f7fc;--bg2:#eef2fa;--surface:#fff;--text:#10172c;--secondary:#536079;--muted:#727e96;--line:rgba(61,77,128,.16);--blue:#166fef;--violet:#7738ff;--green:#00a970;color-scheme:light}
+html[data-theme="light"]{--bg:#f5f7fc;--bg2:#eef2fa;--surface:#fff;--text:#10172c;--secondary:#536079;--muted:#727e96;--line:rgba(61,77,128,.16);--blue:#0068d7;--violet:#7738ff;--green:#00a970;color-scheme:light}
+html[data-theme="light"] .button-primary{color:#fff}
 body{background:var(--bg);color:var(--text);transition:background-color .35s,color .35s}
 .portfolio-home{overflow:hidden;background:radial-gradient(ellipse at 75% 2%,#15325522,transparent 35%),var(--bg);transition:background .35s,color .35s}
 .portfolio-home .section-wrap{width:min(calc(100% - 88px),1120px)}
+html[data-theme="light"] .home-actions .button-primary{background:linear-gradient(100deg,#0068d7,#6633cc);color:#fff}
 .site-header{width:min(calc(100% - 58px),1160px);top:10px;border-radius:15px}
 .site-header.is-scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);border-color:var(--line);box-shadow:0 14px 46px #0002;backdrop-filter:blur(18px)}
 .nav-inner{height:56px;padding:0 11px;gap:20px}.brand{min-width:175px;gap:8px}.brand-logo{width:30px;height:30px}.brand-name{font-family:var(--font-geist-sans),Arial,sans-serif;font-size:10px;letter-spacing:-.02em;color:var(--text)}
