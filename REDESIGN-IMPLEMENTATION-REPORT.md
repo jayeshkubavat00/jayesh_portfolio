@@ -19,7 +19,7 @@ New `/skills` and `/case-studies` pages make those sections directly accessible.
 - Updated title, Ahmedabad location, phone, email, LinkedIn and GitHub in centralized `src/data/profile.ts`.
 - Added the supplied employment history inside About under “Professional Background”; no standalone Experience page or nav item was added.
 - Set the experience label to 3+ years, following the continuous dates supplied in the implementation brief.
-- Added the confirmed M.Sc. IT (2024–Present, Currently Pursuing) and retained the BCA (2021–2024).
+- Updated the confirmed M.Sc. IT as completed in 2026 (2024–2026) and retained the BCA (2021–2024).
 - Added the supplied AI-assisted tools (OpenAI Codex, Cursor, Claude Code and Trae). Qoder/Queue was omitted because the brief said to verify the intended product name first.
 
 ### Sections and navigation

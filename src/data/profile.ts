@@ -15,7 +15,7 @@ export const profile = {
     { company: "Apliket Technology", title: "Flutter Developer", period: "May 2023 – February 2026" }
   ],
   education: [
-    { degree: "Master of Science in Information Technology (M.Sc. IT)", school: "Saurashtra University, Rajkot", period: "2024 – Present", note: "Currently Pursuing" },
+    { degree: "Master of Science in Information Technology (M.Sc. IT)", school: "Saurashtra University, Rajkot", period: "2024 – 2026" },
     { degree: "Bachelor of Computer Applications (BCA)", school: "Saurashtra University", period: "2021 – 2024" }
   ],
   availability: "Project inquiries welcome"

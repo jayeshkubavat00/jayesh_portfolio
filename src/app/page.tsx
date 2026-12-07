@@ -63,7 +63,7 @@ export default function Home() {
 
     <section className="home-section home-education section-wrap" id="education">
       <div className="home-section-heading home-section-heading-small"><div><span className="eyebrow">EDUCATION</span><h2>Academic background</h2></div><GraduationCap size={26}/></div>
-      <div className="education-cards">{profile.education.map((item) => <article className="education-card" key={item.degree}><div className="education-icon"><GraduationCap size={20}/></div><div><h3>{item.degree}</h3><p>{item.period} · {item.school}</p>{"note" in item && item.note && <small>{item.note}</small>}</div></article>)}</div>
+      <div className="education-cards">{profile.education.map((item) => <article className="education-card" key={item.degree}><div className="education-icon"><GraduationCap size={20}/></div><div><h3>{item.degree}</h3><p>{item.period} · {item.school}</p></div></article>)}</div>
     </section>
 
     <section className="home-section home-highlights section-wrap" id="highlights-work">

@@ -36,7 +36,7 @@ The form validates fields in the browser and prepares a `mailto:` message. It do
 
 ## Resume and content review
 
-The source résumé itself was not present in the workspace or supplied attachment. This site therefore does not publish a generated résumé file; the résumé links ask the visitor to request it by email. Jayesh confirmed that he is currently pursuing an M.Sc. IT (2024–Present). Remote/relocation preference and notice period are not published. Store listings that did not match the project descriptions were removed. Retained project listings still need ownership and attribution confirmation.
+The source résumé itself was not present in the workspace or supplied attachment. This site therefore does not publish a generated résumé file; the résumé links ask the visitor to request it by email. Jayesh confirmed that he completed an M.Sc. IT at Saurashtra University in 2026 (2024–2026). Remote/relocation preference and notice period are not published. Store listings that did not match the project descriptions were removed. Retained project listings still need ownership and attribution confirmation.
 
 ## Content strategy
 

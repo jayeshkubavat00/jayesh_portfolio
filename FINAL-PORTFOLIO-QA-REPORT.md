@@ -9,7 +9,7 @@
 
 | Area | Status | Evidence / limitation |
 |---|---|---|
-| User-confirmed education | **Passed** | M.Sc. IT at Saurashtra University, 2024–Present, currently pursuing; BCA retained. |
+| User-confirmed education | **Passed** | M.Sc. IT at Saurashtra University, completed in 2026 (2024–2026); BCA retained. |
 | Authentic screenshots | **Not available** | The supplied project images inspected are conceptual artwork. They remain identified as concepts; no generated or unapproved images were presented as app screenshots. |
 | Responsive rendering | **Passed with viewport rounding noted** | Eight requested routes × six target widths × two themes (96 route/theme/width checks); no page overflow, failed images, or missing footers observed after hydration. |
 | Theme rendering | **Passed** | Both themes exercised across the 8-route matrix; theme switch and mobile theme control changed rendered colors. Representative text/control color pairs were measured. |
@@ -21,7 +21,7 @@
 
 ## Enhancements and corrections
 
-- Education now shows the user-confirmed M.Sc. IT program at Saurashtra University (2024–Present, currently pursuing) and retains the BCA. About and Home both show the education information.
+- Education now shows the user-confirmed M.Sc. IT program at Saurashtra University, completed in 2026 (2024–2026), and retains the BCA. About and Home both show the education information.
 - ZAZU’s case study describes the supplied Flutter contribution and separates it from backend-team ownership. Fantasy identifies Jayesh’s role as Flutter Developer and labels the project **MVP**; undocumented backend ownership and state-management details are not attributed.
 - MySOS’s Google Play URL returned a 404 in browser verification, so that outbound link was removed rather than replaced with a guessed URL.
 - Project artwork remains marked as concept artwork. Existing project image loading uses `next/image`; screenshot presentation uses contain sizing. `public/images/projects/README.md` documents how to add owner-approved authentic captures and accurate alt text.
