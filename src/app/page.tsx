@@ -73,7 +73,7 @@ export default function Home() {
 
     <section className="home-section home-about section-wrap" id="about" aria-labelledby="home-about-heading">
       <div className="about-badge"><Image src="/portfolio/logo-badge-about.png" alt="Jayesh Kubavat initials logo" width={380} height={376} loading="lazy"/><span>AHMEDABAD · INDIA</span></div>
-      <div className="about-main"><span className="eyebrow">ABOUT ME</span><h2 id="home-about-heading">Building the details that make apps <span>work.</span></h2><p>{profile.summary}</p><Link href="/about" className="text-link">More about my work <ArrowRight size={16}/></Link></div>
+      <div className="about-main"><span className="eyebrow">ABOUT ME</span><h2 id="home-about-heading">Building the details<br/>that make apps <span>work.</span></h2><p>{profile.summary}</p><Link href="/about" className="text-link">More about my work <ArrowRight size={16}/></Link></div>
       <ul className="about-facts" aria-label="Profile details"><li><MapPin size={16} aria-hidden="true"/>{profile.location}</li><li><Smartphone size={16} aria-hidden="true"/>{profile.title}</li><li><BriefcaseBusiness size={16} aria-hidden="true"/>{profile.experience}</li></ul>
     </section>
 
