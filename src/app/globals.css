@@ -247,6 +247,10 @@ html[data-theme="light"] .skills-page-groups .skill-chip{background:#fff;color:#
 @media(max-width:650px){.home-about{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:18px;padding:19px;border-radius:17px}.about-badge{grid-row:auto;aspect-ratio:auto;width:auto;height:auto;display:flex;justify-content:flex-start;gap:12px;padding:0;border:0;background:none}.about-badge img{width:54px;height:54px}.about-badge>span{font-size:10px}.about-main h2{max-width:19ch;font-size:clamp(27px,8vw,32px);line-height:1.12;margin:8px 0 10px}.about-main h2 br{display:none}.about-main>p{font-size:15px;line-height:1.65}.about-main .text-link{min-height:44px;font-size:14px}.about-facts{grid-column:1;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:14px}.about-facts li,.about-facts li:last-child{grid-column:auto;min-height:48px;padding:10px 12px;font-size:14px}}
 @media(max-width:370px){.home-about{padding:16px}.about-main h2{font-size:26px}.about-facts li{padding-inline:10px}}
 
+/* Give the archive project cards more room at each responsive size. */
+@media(min-width:651px){.archive-grid{column-gap:clamp(24px,2.2vw,32px);row-gap:clamp(42px,3.6vw,52px)}}
+@media(max-width:650px){.archive-grid{row-gap:28px}}
+
 /* Mobile home is a recruiter review path; detailed sections remain on their own pages. */
 .hero-title-compact,.hero-summary-compact,.home-experience-mobile{display:none}
 .home-hero h1>.hero-title-full,.home-hero h1>.hero-title-compact{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
