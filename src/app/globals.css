@@ -246,3 +246,80 @@ html[data-theme="light"] .skills-page-groups .skill-chip{background:#fff;color:#
 @media(max-width:900px){.home-about{grid-template-columns:100px minmax(0,1fr);gap:20px;padding:22px}.about-badge{grid-row:1/3}.about-main h2{font-size:clamp(28px,4vw,36px)}.about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.about-facts li:last-child{grid-column:1/-1}}
 @media(max-width:650px){.home-about{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:18px;padding:19px;border-radius:17px}.about-badge{grid-row:auto;aspect-ratio:auto;width:auto;height:auto;display:flex;justify-content:flex-start;gap:12px;padding:0;border:0;background:none}.about-badge img{width:54px;height:54px}.about-badge>span{font-size:10px}.about-main h2{max-width:19ch;font-size:clamp(27px,8vw,32px);line-height:1.12;margin:8px 0 10px}.about-main h2 br{display:none}.about-main>p{font-size:15px;line-height:1.65}.about-main .text-link{min-height:44px;font-size:14px}.about-facts{grid-column:1;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:14px}.about-facts li,.about-facts li:last-child{grid-column:auto;min-height:48px;padding:10px 12px;font-size:14px}}
 @media(max-width:370px){.home-about{padding:16px}.about-main h2{font-size:26px}.about-facts li{padding-inline:10px}}
+
+/* Mobile home is a recruiter review path; detailed sections remain on their own pages. */
+.hero-title-compact,.hero-summary-compact,.home-experience-mobile{display:none}
+.home-hero h1>.hero-title-full,.home-hero h1>.hero-title-compact{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
+.home-hero h1 .hero-title-full>span,.home-hero h1 .hero-title-compact>span{background:linear-gradient(95deg,var(--blue),var(--violet));background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media(max-width:650px){
+  .hero-title-full,.hero-summary-full{display:none}
+  .hero-title-compact,.hero-summary-compact{display:inline}
+  .home-hero{padding-top:88px;gap:0}
+  .home-hero-copy>.eyebrow{font-size:10px;line-height:1.5;letter-spacing:.09em}
+  .home-hero h1{max-width:13ch;margin-top:11px;font-size:clamp(40px,10vw,48px);line-height:1.02;letter-spacing:-.06em}
+  .home-hero-copy>p{max-width:38ch;margin:13px 0 16px;font-size:15px;line-height:1.6}
+  .home-actions{flex-wrap:wrap;gap:9px}
+  .home-actions .button{min-height:44px;padding-inline:15px;font-size:13px}
+  .home-location{margin-top:14px;font-size:13px}
+  .hero-social-links{gap:16px;margin-top:10px;font-size:13px}
+  .home-hero-art{min-height:0;height:170px;margin:8px -6px 0;overflow:hidden}
+  .home-hero-art>img{width:min(100%,310px);max-height:170px;object-fit:contain}
+  .hero-art-label{right:5%;bottom:4px;font-size:8px}
+  .home-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:9px;padding:10px 0 15px}
+  .home-stats article,.home-stats article:first-child,.home-stats article:last-child{min-width:0;gap:7px;padding:9px 7px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+  .home-stats article>svg{width:17px;height:17px;flex:none}
+  .home-stats article>div{min-width:0}
+  .home-stats b{font-size:13px;line-height:1.25}
+  .home-stats article span{font-size:10px;line-height:1.35}
+  .home-projects{padding-top:26px}
+  .home-section{padding-top:29px;padding-bottom:19px}
+  .home-section-heading{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin-bottom:15px}
+  .home-section-heading h2,.home-practice h2{font-size:29px;line-height:1.08;letter-spacing:-.05em}
+  .home-section-heading>div:last-child{width:auto;padding:0}
+  .home-section-heading>div:last-child p,.home-section-heading>p{max-width:42ch;font-size:14px;line-height:1.55;margin:0 0 4px}
+  .home-section-heading .text-link{font-size:13px;min-height:42px;align-items:center}
+  .home-project-grid{grid-template-columns:1fr;gap:11px}
+  .home-project-card,.home-project-card.home-project-featured{display:block;min-height:0;padding:16px;border-radius:14px}
+  .home-project-card:nth-child(n+4){display:none}
+  .home-feature-art-link{display:none}
+  .home-project-copy{padding:0}
+  .home-project-copy .project-meta{flex-wrap:wrap;gap:6px 12px;font-size:11px;line-height:1.45}
+  .home-project-copy h3{font-size:20px;line-height:1.2;margin:9px 0 7px}
+  .home-project-copy>p{display:block;overflow:visible;font-size:14px;line-height:1.55;margin:8px 0 12px}
+  .home-project-copy .tag-row{gap:6px}
+  .home-project-copy .tag-row span{font-size:11px;padding:6px 9px}
+  .home-project-copy .text-link,.project-website-link{min-height:42px;align-items:center;font-size:13px}
+  .project-website-link{margin:4px 0 0 13px}
+  .home-services,.home-cases,.home-other,.home-highlights,.home-about,.home-lab-section{display:none}
+  .home-skills .skill-group:nth-child(n+4){display:none}
+  .home-skills .skill-group{padding:15px 0}
+  .home-skills .skill-group h3{font-size:16px;line-height:1.35}
+  .home-skills .skill-chip{min-height:36px;padding:7px 9px;font-size:12px}
+  .home-skills .services-cta{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
+  .home-experience-mobile{display:block;border-top:1px solid var(--line)}
+  .mobile-experience-list{border-top:1px solid var(--line);margin-bottom:9px}
+  .mobile-experience-list article{display:grid;grid-template-columns:minmax(105px,.75fr) minmax(0,1.25fr);gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .mobile-experience-list article>span{font-size:12px;line-height:1.5;color:var(--secondary)}
+  .mobile-experience-list h3{margin:0;font-size:15px;line-height:1.4;font-weight:600}
+  .mobile-experience-list p{margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--secondary)}
+  .home-experience-mobile>.text-link{display:inline-flex;align-items:center;min-height:44px;gap:7px;font-size:13px}
+  .home-education .education-cards{grid-template-columns:1fr;gap:9px}
+  .home-education .education-card{min-height:0;gap:12px;padding:14px;border-radius:12px}
+  .home-education .education-card h3{font-size:14px;line-height:1.45}
+  .home-education .education-card p{font-size:12px;line-height:1.55}
+  .home-contact{margin-top:0;padding:37px 5px 45px}
+  .home-contact h2{font-size:clamp(34px,9vw,42px);line-height:1.07}
+  .home-contact>p{font-size:14px;line-height:1.55;max-width:34ch}
+  .home-contact .button{min-height:44px;font-size:13px}
+}
+@media(max-width:380px){
+  .home-hero h1{font-size:39px}
+  .home-hero-art{height:148px}
+  .home-hero-art>img{max-height:148px}
+  .home-stats article,.home-stats article:first-child,.home-stats article:last-child{display:block;padding:9px 7px}
+  .home-stats article>svg{margin-bottom:5px}
+  .home-stats b{font-size:12px}
+  .home-stats article span{font-size:9px}
+  .home-project-card,.home-project-card.home-project-featured{padding:13px}
+  .mobile-experience-list article{grid-template-columns:1fr;gap:4px}
+}

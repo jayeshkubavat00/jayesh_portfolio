@@ -16,8 +16,8 @@ export default function Home() {
     <section className="home-hero section-wrap" id="home">
       <div className="home-hero-copy">
         <div className="eyebrow"><span className="availability-pip"/> FLUTTER DEVELOPER <span className="hero-divider">·</span> MOBILE APPLICATION ENGINEER</div>
-        <h1>Building scalable<br/>mobile experiences<br/><span>with Flutter.</span></h1>
-        <p>I’m Jayesh Kubavat, a Flutter developer focused on building reliable Android and iOS applications. I work across application architecture, API integrations, real-time functionality, and native platform capabilities to deliver production-ready mobile experiences.</p>
+        <h1><span className="hero-title-full">Building scalable<br/>mobile experiences<br/><span>with Flutter.</span></span><span className="hero-title-compact">Reliable Flutter<br/><span>apps, built to scale.</span></span></h1>
+        <p><span className="hero-summary-full">I’m Jayesh Kubavat, a Flutter developer focused on building reliable Android and iOS applications. I work across application architecture, API integrations, real-time functionality, and native platform capabilities to deliver production-ready mobile experiences.</span><span className="hero-summary-compact">I build dependable Android and iOS apps with Flutter, including API integrations, real-time features, and native platform capabilities.</span></p>
         <div className="home-actions"><Link className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={16}/></Link><Link className="button button-quiet" href="/contact">Let’s connect <ArrowUpRight size={16}/></Link></div>
         <div className="home-location"><MapPin size={14}/> {profile.location}</div>
         <div className="hero-social-links"><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={`mailto:${profile.email}`}>Email</a></div>
@@ -35,6 +35,12 @@ export default function Home() {
       <div className="home-section-heading home-section-heading-small"><div><span className="eyebrow">TECHNICAL SKILLS</span><h2>Tools for mobile<br/>product engineering.</h2></div><p>Skills and tools grounded in the professional profile provided.</p></div>
       <div className="skill-groups">{skillGroups.slice(0, 5).map((group) => <section className="skill-group" key={group.title}><div><h3>{group.title}</h3></div><div className="skills-grid">{group.skills.map((skill) => <span className="skill-chip" key={skill}>{skill}</span>)}</div></section>)}</div>
       <Link className="services-cta text-link" href="/skills">View all technical skills <ArrowRight size={15}/></Link>
+    </section>
+
+    <section className="home-section home-experience-mobile section-wrap" aria-labelledby="home-experience-heading">
+      <div className="home-section-heading home-section-heading-small"><div><span className="eyebrow">PROFESSIONAL EXPERIENCE</span><h2 id="home-experience-heading">Mobile development<br/>experience.</h2></div><BriefcaseBusiness size={24}/></div>
+      <div className="mobile-experience-list">{profile.experienceHistory.map((item) => <article key={item.company}><span>{item.period}</span><div><h3>{item.company}</h3><p>{item.title}</p></div></article>)}</div>
+      <Link className="text-link" href="/about">View full profile <ArrowRight size={15}/></Link>
     </section>
 
     <section className="home-section home-services section-wrap" id="services">
