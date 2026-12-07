@@ -71,10 +71,10 @@ export default function Home() {
       <div className="engineering-highlight-list"><p><span>01</span> Custom Flutter plugin with native SDK integration.</p><p><span>02</span> Real-time application features across messaging, notifications and live updates.</p><p><span>03</span> Solo development and team collaboration across multiple mobile domains.</p></div>
     </section>
 
-    <section className="home-section home-about section-wrap" id="about">
+    <section className="home-section home-about section-wrap" id="about" aria-labelledby="home-about-heading">
       <div className="about-badge"><Image src="/portfolio/logo-badge-about.png" alt="Jayesh Kubavat initials logo" width={380} height={376} loading="lazy"/><span>AHMEDABAD · INDIA</span></div>
-      <div className="about-main"><span className="eyebrow">ABOUT ME</span><h2>Building the details<br/>that make apps <span>work.</span></h2><p>{profile.summary}</p><Link href="/about" className="text-link">More about my work <ArrowRight size={16}/></Link></div>
-      <div className="about-facts"><span><MapPin size={15}/>{profile.location}</span><span><Smartphone size={15}/>{profile.title}</span><span><BriefcaseBusiness size={15}/>{profile.experience}</span></div>
+      <div className="about-main"><span className="eyebrow">ABOUT ME</span><h2 id="home-about-heading">Building the details that make apps <span>work.</span></h2><p>{profile.summary}</p><Link href="/about" className="text-link">More about my work <ArrowRight size={16}/></Link></div>
+      <ul className="about-facts" aria-label="Profile details"><li><MapPin size={16} aria-hidden="true"/>{profile.location}</li><li><Smartphone size={16} aria-hidden="true"/>{profile.title}</li><li><BriefcaseBusiness size={16} aria-hidden="true"/>{profile.experience}</li></ul>
     </section>
 
     <section className="home-section home-lab-section section-wrap" id="flutter-lab">

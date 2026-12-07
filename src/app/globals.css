@@ -230,3 +230,19 @@ html[data-theme="light"] .skills-page-groups .skill-chip{background:#fff;color:#
 .case-scope{padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--secondary);font-size:13px;line-height:1.7}
 .case-scope strong{color:var(--text)}
 @media(max-width:760px){.case-study-implementation{grid-template-columns:1fr;gap:8px;padding-inline:0}.about-education{padding-bottom:48px}.about-education .education-cards{grid-template-columns:1fr}}
+
+/* About preview: give the profile copy room and keep its facts readable at every width. */
+.home-about{grid-template-columns:clamp(112px,12vw,148px) minmax(0,1fr);align-items:center;gap:clamp(20px,3vw,38px);margin-top:28px;padding:clamp(22px,3vw,36px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,color-mix(in srgb,var(--surface) 88%,var(--blue) 12%),var(--surface) 52%)}
+.about-badge{grid-row:1/3;width:100%;height:auto;aspect-ratio:1;gap:9px;padding:12px;background:radial-gradient(ellipse at 60% 100%,color-mix(in srgb,var(--blue) 18%,transparent),transparent 65%),var(--bg2)}
+.about-badge img{width:clamp(58px,6vw,78px);height:auto}
+.about-badge>span{font-size:9px}
+.about-main{min-width:0}
+.about-main h2{max-width:24ch;font-size:clamp(30px,3vw,40px);line-height:1.1;letter-spacing:-.055em;margin:9px 0 12px}
+.about-main>p{max-width:66ch;font-size:16px;line-height:1.7;margin:0;color:var(--secondary)}
+.about-main .text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:9px;font-size:14px}
+.about-facts{grid-column:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:18px 0 0;border:0;border-top:1px solid var(--line);list-style:none}
+.about-facts li{display:flex;align-items:center;gap:10px;min-width:0;min-height:58px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--bg2) 66%,var(--surface));font-size:14px;line-height:1.45;color:var(--secondary);overflow-wrap:anywhere}
+.about-facts svg{width:17px;height:17px;flex:none;color:var(--violet)}
+@media(max-width:900px){.home-about{grid-template-columns:100px minmax(0,1fr);gap:20px;padding:22px}.about-badge{grid-row:1/3}.about-main h2{font-size:clamp(28px,4vw,36px)}.about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.about-facts li:last-child{grid-column:1/-1}}
+@media(max-width:650px){.home-about{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:18px;padding:19px;border-radius:17px}.about-badge{grid-row:auto;aspect-ratio:auto;width:auto;height:auto;display:flex;justify-content:flex-start;gap:12px;padding:0;border:0;background:none}.about-badge img{width:54px;height:54px}.about-badge>span{font-size:10px}.about-main h2{max-width:19ch;font-size:clamp(27px,8vw,32px);line-height:1.12;margin:8px 0 10px}.about-main h2 br{display:none}.about-main>p{font-size:15px;line-height:1.65}.about-main .text-link{min-height:44px;font-size:14px}.about-facts{grid-column:1;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:14px}.about-facts li,.about-facts li:last-child{grid-column:auto;min-height:48px;padding:10px 12px;font-size:14px}}
+@media(max-width:370px){.home-about{padding:16px}.about-main h2{font-size:26px}.about-facts li{padding-inline:10px}}
